@@ -85,6 +85,55 @@ header.scrolled .nav{background:rgba(255,250,242,.62);box-shadow:0 14px 38px rgb
 @media(max-width:800px){.tab{min-height:42px}.nav{padding:12px 15px}.brand{font-size:20px}.section-head{margin-bottom:27px}.wa{width:52px;height:52px;right:16px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){.loyalty-card:after{animation:none!important}}
 
+
+/* Vivid editorial refresh: warmer colour, stronger contrast, richer section rhythm */
+:root{--cream:#fff1dc;--paper:#fffaf1;--ink:#26150f;--muted:#72584a;--coffee:#35180f;--rust:#e45b2f;--line:#7d39252b}
+body{background:#fff1dc;background-image:radial-gradient(ellipse at 8% 15%,#ffd9a8 0,transparent 28%),radial-gradient(ellipse at 92% 42%,#f6c7a0 0,transparent 25%)}
+.announcement{background:linear-gradient(90deg,#30130d,#6d2b17 48%,#30130d);color:#ffe2b8;font-weight:700}
+.nav{background:rgba(255,248,235,.78);border-color:#fff;box-shadow:0 18px 48px #38170d35,inset 0 1px #fff}
+.brand small{color:#e45b2f}
+.nav-cta,.btn{background:linear-gradient(115deg,#e85c2d,#b9381c);box-shadow:0 8px 22px #9f381d30}
+.nav-cta:hover,.btn:hover{background:linear-gradient(115deg,#f17b36,#d44823)}
+.hero{position:relative;isolation:isolate;max-width:none;padding-left:max(7%,calc((100% - 1200px)/2));padding-right:max(7%,calc((100% - 1200px)/2));background:radial-gradient(ellipse at 85% 20%,#a84c25 0,transparent 34%),linear-gradient(115deg,#35170f 0%,#5b2415 57%,#8a391c 100%);color:#fff4e4;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.18;background-image:radial-gradient(#ffd39b 1px,transparent 1px);background-size:25px 25px;mask-image:linear-gradient(90deg,transparent,#000)}
+.hero .eyebrow{color:#ffc27c}.hero h1{color:#fff4e4}.hero h1 em{color:#ffb34e}.hero .lead,.hero .note{color:#f3d9c5}.hero .btn{background:linear-gradient(120deg,#ffb44d,#ef702f);color:#35170f}.hero .btn.alt{background:#fff4e4;color:#4a2114;border:1px solid #fff}
+.hero-image img{border-radius:48% 48% 12px 12px;border:5px solid #ffdbad;box-shadow:0 25px 65px #16090375}
+.stamp{background:linear-gradient(145deg,#ffbd58,#e75b2c);color:#35170f;box-shadow:0 14px 35px #16090355}
+.float-note{background:#fff7e9ed;color:#35170f}
+.eyebrow{color:#d94d28}
+.section h2{color:#35180f}
+.about{background:linear-gradient(120deg,#fff5e7,#f8d7b6);border-radius:0 0 34px 34px}
+.about img{box-shadow:18px 18px 0 #e76a3a;border-radius:8px 115px 8px 8px}
+.menu-section{background:linear-gradient(180deg,#fffaf1,#ffe6cb)}
+.menu-section .eyebrow{color:#df542c}
+.tab{border-color:#d8a88c;color:#63301f}.tab.active,.tab:hover{background:#e6532b;border-color:#e6532b}
+.dish{border:1px solid #f0c7a6;box-shadow:0 8px 25px #79371a10}
+.dish:hover{box-shadow:0 18px 35px #79371a25}
+.dish img{height:210px}
+.price{color:#df4e25}
+.band{background:radial-gradient(ellipse at 15% 20%,#9e4926 0,transparent 34%),linear-gradient(115deg,#32150e,#642715 65%,#8a371c)}
+.band .eyebrow{color:#ffc17d!important}
+.band .btn{background:linear-gradient(120deg,#ffbd59,#f17b36);color:#35170f}
+.ticker{background:#ef6a38;color:#fff4e4;padding:15px 0}
+.promo-card{background:linear-gradient(145deg,#fff9ed,#ffd9b8);border:1px solid #efb68f;box-shadow:0 12px 28px #76351c12}
+.promo-card.dark{background:linear-gradient(145deg,#35170f,#84371c);color:#fff1df}
+.promo-card:nth-child(3){background:linear-gradient(145deg,#f7b94e,#ed7a38);color:#35170f}
+.promo-card:nth-child(3) p{color:#60301c}
+.promo-card h3{font-size:28px}
+.loyalty-section{background:linear-gradient(120deg,#f8c77f,#f18a4b 58%,#dc542e);color:#35170f}
+.loyalty-section .eyebrow{color:#78301b}.loyalty-section h2{color:#35170f}.loyalty-copy p{color:#59301e}
+.loyalty-card{background:radial-gradient(circle at 90% 5%,#a75a32 0,transparent 36%),linear-gradient(135deg,#30150e,#612816 65%,#8c3d20);border:1px solid #ffcf8b;box-shadow:0 25px 55px #59210f55}
+.reviews-panel{background:linear-gradient(135deg,#ffe4c7,#fff6e9);border:1px solid #efc09d}
+.gallery div{border:3px solid #fff0dd;box-shadow:0 12px 28px #6a2c171f}
+.reservation-section{background:linear-gradient(120deg,#fff8ed,#f9d9bd)}
+.reservation-form{border:1px solid #efc09d;box-shadow:0 20px 50px #78351b17}
+.visit-section{background:linear-gradient(125deg,#f6c58c,#f8e0c5)}
+.visit-card{box-shadow:0 15px 35px #78351b15;border:1px solid #efc09d}
+footer{background:linear-gradient(110deg,#24100b,#512113 75%,#702d17)}
+.wa{background:linear-gradient(145deg,#2c9b68,#146744);box-shadow:0 10px 28px #193d2c55}
+@media(max-width:800px){.hero{padding-left:6%;padding-right:6%;padding-top:145px}.hero-image{margin-top:8px}.about{border-radius:0 0 24px 24px}.dish img{height:190px}}
+@media(prefers-reduced-motion:reduce){.hero:before{display:none}}
+
 </style></head><body>
 
 <div class="coffee-intro" id="coffeeIntro" aria-label="Main Avenue Café welcome screen">
